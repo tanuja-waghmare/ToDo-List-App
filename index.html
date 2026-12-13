@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow | To-Do List</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <div class="container">
+
+        
+        <header>
+            <h1>TaskFlow</h1>
+            <p>Organize your tasks. Achieve your goals.</p>
+        </header>
+
+        
+        <main class="todo-card">
+
+           
+            <form id="taskForm" class="input-section">
+                <input
+                    type="text"
+                    id="taskInput"
+                    placeholder="Enter a new task..."
+                    maxlength="150"
+                    autocomplete="off"
+                    required
+                >
+                <button type="submit">+ Add Task</button>
+            </form>
+
+           
+            <section class="stats">
+
+                <div class="stat-box">
+                    <h2 id="totalCount">0</h2>
+                    <p>Total</p>
+                </div>
+
+                <div class="stat-box">
+                    <h2 id="pendingCount">0</h2>
+                    <p>Pending</p>
+                </div>
+
+                <div class="stat-box">
+                    <h2 id="completedCount">0</h2>
+                    <p>Completed</p>
+                </div>
+
+            </section>
+
+            
+            <section class="filter-section">
+
+                <button class="filter-btn active" data-filter="all">
+                    All
+                </button>
+
+                <button class="filter-btn" data-filter="pending">
+                    Pending
+                </button>
+
+                <button class="filter-btn" data-filter="completed">
+                    Completed
+                </button>
+
+            </section>
+
+            
+            <div class="task-heading">
+                <h2>My Tasks</h2>
+                <button id="clearCompleted">Clear Completed</button>
+            </div>
+
+           
+            <ul id="taskList"></ul>
+
+            <p id="emptyMessage">
+                No tasks found. Add a task to get started!
+            </p>
+
+        </main>
+
+        
+        <footer>
+            <p>Stay focused. Stay productive. ✨</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>

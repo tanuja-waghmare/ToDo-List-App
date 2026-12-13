@@ -1,0 +1,285 @@
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f3fa;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px 15px;
+}
+
+.container {
+    width: 100%;
+    max-width: 600px;
+}
+
+
+
+header {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+header h1 {
+    color: #6655cc;
+    font-size: 38px;
+    margin-bottom: 8px;
+}
+
+header p {
+    color: #777;
+    font-size: 14px;
+}
+
+
+
+.todo-card {
+    background: white;
+    padding: 28px;
+    border-radius: 15px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+}
+
+
+
+.input-section {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.input-section input {
+    flex: 1;
+    min-width: 0;
+    padding: 14px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    outline: none;
+    font-size: 14px;
+}
+
+.input-section input:focus {
+    border-color: #6655cc;
+}
+
+.input-section button {
+    padding: 14px 18px;
+    background: #6655cc;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.input-section button:hover {
+    background: #5140b3;
+}
+
+
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.stat-box {
+    background: #f4f3fc;
+    text-align: center;
+    padding: 15px 8px;
+    border-radius: 9px;
+}
+
+.stat-box h2 {
+    color: #6655cc;
+    font-size: 25px;
+    margin-bottom: 5px;
+}
+
+.stat-box p {
+    color: #777;
+    font-size: 13px;
+}
+
+
+
+.filter-section {
+    display: flex;
+    gap: 10px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 18px;
+    margin-bottom: 22px;
+}
+
+.filter-btn {
+    background: transparent;
+    border: none;
+    padding: 9px 14px;
+    color: #777;
+    cursor: pointer;
+    border-radius: 6px;
+    font-size: 13px;
+}
+
+.filter-btn.active {
+    background: #6655cc;
+    color: white;
+}
+
+
+
+.task-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 18px;
+    gap: 10px;
+}
+
+.task-heading h2 {
+    color: #333;
+    font-size: 20px;
+}
+
+#clearCompleted {
+    border: none;
+    background: transparent;
+    color: #e05252;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+#clearCompleted:hover {
+    text-decoration: underline;
+}
+
+
+
+#taskList {
+    list-style: none;
+}
+
+.task-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 14px;
+    background: #f8f8fb;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    margin-bottom: 12px;
+}
+
+.task-content {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex: 1;
+    min-width: 0;
+}
+
+.task-content input {
+    width: 18px;
+    height: 18px;
+    accent-color: #6655cc;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.task-text {
+    color: #333;
+    font-size: 14px;
+    overflow-wrap: anywhere;
+}
+
+.task-item.completed .task-text {
+    text-decoration: line-through;
+    color: #999;
+}
+
+
+
+.delete-btn {
+    background: #ffe8e8;
+    color: #d94444;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.delete-btn:hover {
+    background: #ffd0d0;
+}
+
+
+
+#emptyMessage {
+    text-align: center;
+    color: #999;
+    font-size: 14px;
+    padding: 25px 5px;
+}
+
+
+
+footer {
+    text-align: center;
+    margin-top: 22px;
+    color: #888;
+    font-size: 13px;
+}
+
+
+
+@media (max-width: 480px) {
+
+    .todo-card {
+        padding: 18px;
+    }
+
+    header h1 {
+        font-size: 32px;
+    }
+
+    .input-section {
+        flex-direction: column;
+    }
+
+    .input-section button {
+        width: 100%;
+    }
+
+    .filter-section {
+        gap: 5px;
+    }
+
+    .filter-btn {
+        flex: 1;
+        padding: 9px 5px;
+    }
+
+    .task-heading h2 {
+        font-size: 17px;
+    }
+
+    .stats {
+        gap: 7px;
+    }
+
+    .stat-box h2 {
+        font-size: 21px;
+    }
+}
